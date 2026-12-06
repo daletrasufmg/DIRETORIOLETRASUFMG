@@ -2622,3 +2622,228 @@ html.js-anim .debate-quote.is-revealed::before {
     display: none;
   }
 }
+
+
+/* ========================================================================
+   POLIMENTO DE MOVIMENTO E INTERAÇÃO (UI MOTION)
+   ======================================================================== */
+.btn:active,
+.turno-filter-btn:active,
+.assist-tab:active {
+  transform: scale(0.97);
+}
+
+.oferta-stat-card:active {
+  transform: translateY(-1px) scale(0.985);
+}
+
+.accordion-panel:not([hidden]) .accordion-body {
+  animation: accordion-reveal 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes accordion-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0.65rem;
+  right: 0.65rem;
+  bottom: 0.2rem;
+  height: 2px;
+  background-color: var(--red-primary);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+
+  .accordion-panel:not([hidden]) .accordion-body,
+  .assist-tabpanel {
+    animation: none !important;
+  }
+
+  .nav-link::after {
+    transition: none !important;
+  }
+}
+
+
+/* ========================================================================
+   ILUSTRAÇÕES DA MAFALDA (QUINO) — INÍCIO E SEÇÕES DO SITE
+   ======================================================================== */
+.hero-mafalda-showcase {
+  margin-top: 1.65rem;
+  padding: 0.95rem 1.15rem;
+  background-color: rgba(69, 10, 10, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.hero-mafalda-copy {
+  flex: 1 1 220px;
+}
+
+.hero-mafalda-kicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 0.25rem;
+}
+
+.hero-mafalda-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  color: #FFFFFF;
+}
+
+.hero-mafalda-trio {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.mafalda-sticker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem;
+  background-color: #FFFFFF;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.22);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mafalda-sticker:hover {
+  transform: translateY(-4px) rotate(-2deg);
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.28);
+}
+
+.mafalda-sticker img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.mafalda-sticker--basta {
+  background-color: #0B0B0B;
+  padding: 0.2rem;
+}
+
+.mafalda-sticker--basta img {
+  width: 50px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Cabeçalhos de seção com companhia ilustrada da Mafalda */
+.section-header-with-mafalda {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.section-header-with-mafalda .section-header {
+  margin-bottom: 0;
+}
+
+.mafalda-section-companion {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 0.85rem;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.section-white .mafalda-section-companion {
+  background-color: var(--bg-paper);
+}
+
+.mafalda-section-companion:hover {
+  transform: translateY(-2px);
+}
+
+.mafalda-section-companion img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.mafalda-companion-caption {
+  max-width: 195px;
+  font-size: 0.8rem;
+  line-height: 1.38;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.mafalda-basta-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #0B0B0B;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--red-primary);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.mafalda-basta-card img {
+  max-height: 220px;
+  width: auto;
+  border-radius: 6px;
+}
+
+.mafalda-basta-caption {
+  margin: 0.6rem 0 0;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.88);
+  font-style: italic;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mafalda-sticker,
+  .mafalda-section-companion {
+    transition: none !important;
+  }
+}

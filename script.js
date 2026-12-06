@@ -174,6 +174,13 @@
           panel.classList.toggle('is-active', isSelected);
 
           if (isSelected) {
+            if (!prefersReducedMotion) {
+              panel.style.animation = 'none';
+              // Force reflow so re-selecting a tab replays its entrance smoothly
+              void panel.offsetWidth;
+              panel.style.animation = '';
+            }
+
             // Garante que os elementos reveláveis da aba recém-aberta apareçam suavemente
             const revealTargets = panel.querySelectorAll('[data-reveal]');
             revealTargets.forEach(function (el, idx) {
