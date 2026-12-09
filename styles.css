@@ -4,13 +4,27 @@
    ========================================================================== */
 
 :root {
-  /* Paleta Institucional */
-  --red-primary: #B91C1C;
-  --red-deep: #991B1B;
-  --red-hover: #7F1D1D;
-  --red-footer: #450A0A;
-  --red-tint: #FEF2F2;
-  --red-border-subtle: rgba(185, 28, 28, 0.18);
+  /* Paleta Institucional: Azul, Amarelo e Branco */
+  --blue-primary: #1D4ED8;
+  --blue-deep: #1E3A8A;
+  --blue-hover: #1E40AF;
+  --blue-footer: #0F172A;
+  --blue-tint: #EFF6FF;
+  --blue-border-subtle: rgba(29, 78, 216, 0.22);
+
+  --yellow-primary: #FACC15;
+  --yellow-warm: #EAB308;
+  --yellow-deep: #854D0E;
+  --yellow-tint: #FEFCE8;
+  --yellow-border: rgba(234, 179, 8, 0.45);
+
+  /* Aliases de compatibilidade para manter toda a estrutura responsiva íntegra */
+  --red-primary: var(--blue-primary);
+  --red-deep: var(--blue-deep);
+  --red-hover: var(--blue-hover);
+  --red-footer: var(--blue-footer);
+  --red-tint: var(--blue-tint);
+  --red-border-subtle: var(--blue-border-subtle);
 
   /* Superfícies & Textos */
   --bg-white: #FFFFFF;
@@ -416,7 +430,7 @@ a:hover {
 .hero {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #991B1B 0%, #7F1D1D 100%);
+  background: linear-gradient(135deg, #1E3A8A 0%, #1D4ED8 58%, #2563EB 100%);
   color: #FFFFFF;
   padding-block: 3.5rem 4rem;
 }
@@ -480,8 +494,8 @@ a:hover {
 .hero-quote {
   margin: 0;
   padding: 1.05rem 1.25rem;
-  border-left: 3px solid rgba(255, 255, 255, 0.7);
-  background-color: rgba(69, 10, 10, 0.4);
+  border-left: 4px solid #FACC15;
+  background-color: rgba(15, 23, 42, 0.34);
   border-radius: 0 var(--radius-md) var(--radius-md) 0;
   text-align: left;
   display: flex;
@@ -518,7 +532,7 @@ a:hover {
   border-radius: var(--radius-lg);
   padding: 1.4rem;
   border: 2px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 18px 40px -12px rgba(30, 10, 10, 0.42);
+  box-shadow: 0 18px 40px -12px rgba(15, 23, 42, 0.36);
 }
 
 .gestao-logo-frame {
@@ -669,7 +683,7 @@ a:hover {
 .card:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
-  border-color: rgba(185, 28, 28, 0.3);
+  border-color: rgba(29, 78, 216, 0.32);
 }
 
 .card-paper {
@@ -1298,7 +1312,7 @@ a:hover {
 .watermark-phrase {
   position: absolute;
   font-family: var(--font-serif);
-  color: rgba(153, 27, 27, 0.055);
+  color: rgba(29, 78, 216, 0.055);
   line-height: 1;
   will-change: transform;
 }
@@ -1312,7 +1326,7 @@ a:hover {
   font-style: italic;
   font-size: clamp(0.95rem, 1.8vw, 1.3rem);
   letter-spacing: 0.04em;
-  color: rgba(153, 27, 27, 0.065);
+  color: rgba(234, 179, 8, 0.12);
 }
 
 .wm-1 { top: 4%; left: 3%; }
@@ -1520,7 +1534,7 @@ html.js-anim .ink-underline.is-drawn .ink-underline-svg path {
 }
 
 .catalog-card:hover {
-  border-color: rgba(185, 28, 28, 0.35);
+  border-color: rgba(29, 78, 216, 0.35);
 }
 
 .catalog-card:hover::before {
@@ -1682,7 +1696,7 @@ html.js-anim .debate-quote.is-revealed::before {
 .assistencia-hero {
   position: relative;
   z-index: 1;
-  background: linear-gradient(135deg, #991B1B 0%, #7F1D1D 100%);
+  background: linear-gradient(135deg, #1E3A8A 0%, #1D4ED8 58%, #2563EB 100%);
   color: #FFFFFF;
   padding-block: 3rem 3.5rem;
 }
@@ -2287,7 +2301,7 @@ html.js-anim .debate-quote.is-revealed::before {
 .search-input:focus {
   outline: none;
   border-color: var(--red-primary);
-  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.14);
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
 }
 
 .search-clear-btn {
@@ -2411,7 +2425,7 @@ html.js-anim .debate-quote.is-revealed::before {
 }
 
 .oferta-table tbody tr:hover {
-  background-color: rgba(254, 242, 242, 0.55);
+  background-color: rgba(239, 246, 255, 0.72);
 }
 
 .turno-badge {
@@ -2846,4 +2860,502 @@ html.js-anim .debate-quote.is-revealed::before {
   .mafalda-section-companion {
     transition: none !important;
   }
+}
+
+
+/* ========================================================================
+   IDENTIDADE VISUAL: AZUL, AMARELO E BRANCO + MASCOTE MAFALDA & HUB INICIAL
+   ======================================================================== */
+.site-header {
+  border-bottom: 3px solid var(--yellow-primary);
+}
+
+.brand-logo-slot {
+  background-color: var(--yellow-tint);
+  border: 2px solid var(--blue-primary);
+  color: var(--blue-deep);
+}
+
+.votes-badge {
+  background-color: var(--yellow-primary);
+  color: #0F172A;
+  border: 1px solid var(--yellow-warm);
+}
+
+.gestao-sidebar {
+  border-top: 5px solid var(--yellow-primary);
+}
+
+.section-kicker {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  background-color: var(--yellow-tint);
+  color: var(--blue-deep);
+  border: 1px solid var(--yellow-border);
+  border-radius: 999px;
+}
+
+.nav-link::after {
+  background-color: var(--yellow-warm);
+  height: 3px;
+}
+
+.site-footer {
+  border-top: 4px solid var(--yellow-primary);
+}
+
+/* Palco da Mascote Mafalda na Página Principal (Grande e Interativa) */
+.hero-mascot-stage {
+  margin-top: 1.5rem;
+  margin-bottom: 1.75rem;
+  padding: 1.35rem;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.98) 0%, #FEFCE8 100%);
+  color: var(--text-main);
+  border-radius: var(--radius-lg);
+  border: 3px solid var(--yellow-primary);
+  box-shadow: 0 18px 38px -12px rgba(15, 23, 42, 0.35);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+@media (min-width: 680px) {
+  .hero-mascot-stage {
+    grid-template-columns: 230px 1fr;
+    padding: 1.5rem 1.75rem;
+  }
+}
+
+.hero-mascot-figure {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFFFF;
+  border: 2px solid var(--blue-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 0.85rem 0.85rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-mascot-badge {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.22rem 0.75rem;
+  background-color: var(--blue-primary);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 999px;
+}
+
+.hero-mascot-img {
+  width: 195px;
+  height: 195px;
+  object-fit: contain;
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
+}
+
+.hero-mascot-figure:hover .hero-mascot-img {
+  transform: scale(1.05) rotate(-1.5deg);
+}
+
+.hero-mascot-dialogue {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.mascot-speech-bubble {
+  position: relative;
+  padding: 1.1rem 1.25rem;
+  background-color: #FFFFFF;
+  border: 2px solid var(--blue-primary);
+  border-radius: var(--radius-md);
+  box-shadow: 0 6px 16px rgba(29, 78, 216, 0.08);
+}
+
+.mascot-speech-tag {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--blue-primary);
+}
+
+.mascot-speech-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--text-main);
+}
+
+.mascot-mood-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.mascot-mood-btn {
+  cursor: pointer;
+  padding: 0.45rem 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--blue-deep);
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--blue-border-subtle);
+  border-radius: 999px;
+  transition: all var(--transition-fast);
+}
+
+.mascot-mood-btn:hover {
+  border-color: var(--blue-primary);
+  background-color: var(--blue-tint);
+}
+
+.mascot-mood-btn.is-active {
+  background-color: var(--blue-primary);
+  color: #FFFFFF;
+  border-color: var(--blue-primary);
+  box-shadow: 0 4px 10px rgba(29, 78, 216, 0.24);
+}
+
+/* Hub Interativo de Acesso Rápido às Seções no Início */
+.hero-hub {
+  position: relative;
+  z-index: 1;
+  margin-top: 2.25rem;
+  padding: 1.65rem;
+  background-color: rgba(255, 255, 255, 0.98);
+  color: var(--text-main);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--yellow-primary);
+  box-shadow: 0 16px 36px -12px rgba(15, 23, 42, 0.3);
+}
+
+.hero-hub-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.95rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.hero-hub-kicker {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue-primary);
+  margin-bottom: 0.2rem;
+}
+
+.hero-hub-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  color: var(--blue-deep);
+}
+
+.hero-hub-hint {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.hero-nav-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 600px) {
+  .hero-nav-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .hero-nav-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.hero-nav-card {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 1rem;
+  background-color: var(--bg-paper);
+  border: 1.5px solid var(--border-light);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: var(--text-main);
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.hero-nav-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--blue-primary);
+  background-color: var(--blue-tint);
+  box-shadow: 0 8px 18px -6px rgba(29, 78, 216, 0.2);
+}
+
+.hero-nav-card--highlight {
+  background-color: var(--yellow-tint);
+  border-color: var(--yellow-warm);
+}
+
+.hero-nav-card--highlight:hover {
+  background-color: #FEF9C3;
+  border-color: var(--blue-primary);
+}
+
+.hero-nav-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-light);
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.hero-nav-card-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.hero-nav-card-body strong {
+  font-size: 0.94rem;
+  color: var(--blue-deep);
+  line-height: 1.25;
+}
+
+.hero-nav-card-body span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+.hero-nav-card-arrow {
+  font-weight: 700;
+  color: var(--blue-primary);
+  transition: transform 180ms ease;
+}
+
+.hero-nav-card:hover .hero-nav-card-arrow {
+  transform: translateX(3px);
+}
+
+/* Mural de Notícias do Lançamento do Site na Página Principal */
+.hero-news-banner {
+  position: relative;
+  z-index: 1;
+  margin-top: 1.75rem;
+  padding: 1.75rem;
+  background: linear-gradient(135deg, #FFFFFF 0%, #EFF6FF 100%);
+  color: var(--text-main);
+  border-radius: var(--radius-lg);
+  border-left: 6px solid var(--yellow-primary);
+  box-shadow: 0 16px 36px -12px rgba(15, 23, 42, 0.32);
+}
+
+.hero-news-header {
+  margin-bottom: 1.15rem;
+}
+
+.hero-news-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.news-pill {
+  display: inline-block;
+  padding: 0.22rem 0.7rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 999px;
+}
+
+.news-pill--yellow {
+  background-color: var(--yellow-primary);
+  color: #0F172A;
+}
+
+.news-pill--blue {
+  background-color: var(--blue-primary);
+  color: #FFFFFF;
+}
+
+.news-date {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.hero-news-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.22rem, 2.2vw, 1.55rem);
+  line-height: 1.3;
+  color: var(--blue-deep);
+}
+
+.hero-news-body {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+@media (min-width: 860px) {
+  .hero-news-body {
+    grid-template-columns: 1.35fr 1fr;
+    align-items: start;
+  }
+}
+
+.hero-news-text p {
+  margin: 0 0 0.85rem;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-main);
+}
+
+.hero-news-text p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-news-pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.news-pillar-item {
+  padding: 0.85rem 1rem;
+  background-color: #FFFFFF;
+  border: 1px solid var(--blue-border-subtle);
+  border-left: 4px solid var(--blue-primary);
+  border-radius: var(--radius-sm);
+}
+
+.news-pillar-item strong {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--blue-deep);
+  margin-bottom: 0.2rem;
+}
+
+.news-pillar-item span {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+/* Destaque Grande da Mafalda "BASTA!" na Seção Assistência Estudantil */
+.assist-basta-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #FEFCE8 0%, #EFF6FF 100%);
+  border: 2px solid var(--blue-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+@media (min-width: 760px) {
+  .assist-basta-hero {
+    grid-template-columns: 280px 1fr;
+    padding: 1.75rem 2rem;
+  }
+}
+
+.assist-basta-figure {
+  margin: 0;
+  padding: 0.75rem;
+  background-color: #0B0B0B;
+  border-radius: var(--radius-md);
+  border: 3px solid var(--yellow-primary);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.25);
+  display: flex;
+  justify-content: center;
+}
+
+.assist-basta-figure img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  max-height: 330px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.assist-basta-tag {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  background-color: var(--yellow-primary);
+  color: #0F172A;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-radius: 999px;
+}
+
+.assist-basta-title {
+  margin: 0 0 0.65rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+  color: var(--blue-deep);
+  line-height: 1.28;
+}
+
+.assist-basta-text {
+  margin: 0 0 1.15rem;
+  font-size: 0.97rem;
+  line-height: 1.65;
+  color: var(--text-main);
+}
+
+.assist-basta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.mafalda-basta-card--large {
+  padding: 1.25rem;
+  border: 3px solid var(--yellow-primary);
+}
+
+.mafalda-basta-card--large img {
+  max-height: 340px;
+  width: auto;
 }

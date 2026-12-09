@@ -586,4 +586,33 @@
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
+
+  /* ========================================================================
+     8. INTERAÇÃO DA MASCOTE MAFALDA NA PÁGINA INICIAL
+     ======================================================================== */
+  const mascotBtns = Array.from(document.querySelectorAll('.mascot-mood-btn'));
+  const mascotImg = document.getElementById('hero-mascot-img');
+  const mascotTag = document.getElementById('mascot-speech-tag');
+  const mascotText = document.getElementById('mascot-speech-text');
+
+  if (mascotBtns.length > 0 && mascotImg && mascotTag && mascotText) {
+    mascotBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        mascotBtns.forEach(function (b) {
+          b.classList.remove('is-active');
+        });
+        btn.classList.add('is-active');
+
+        const nextImg = btn.getAttribute('data-mascot-img');
+        const nextAlt = btn.getAttribute('data-mascot-alt');
+        const nextTag = btn.getAttribute('data-mascot-tag');
+        const nextQuote = btn.getAttribute('data-mascot-quote');
+
+        if (nextImg) mascotImg.src = nextImg;
+        if (nextAlt) mascotImg.alt = nextAlt;
+        if (nextTag) mascotTag.textContent = nextTag;
+        if (nextQuote) mascotText.textContent = nextQuote;
+      });
+    });
+  }
 })();

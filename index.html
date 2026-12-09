@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Site institucional do Diretório Acadêmico Carlos Drummond de Andrade (D.A. Letras) — Faculdade de Letras da Universidade Federal de Minas Gerais (UFMG). Representação estudantil, acolhimento, informações acadêmicas e cultura.">
-  <meta name="theme-color" content="#991B1B">
+  <meta name="theme-color" content="#1D4ED8">
   <title>D.A. Carlos Drummond de Andrade — Letras UFMG</title>
 
   <!-- Tipografia literária (Playfair Display) e sem serifa limpa (Inter) -->
@@ -81,104 +81,251 @@
          ==================================================================== -->
     <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="hero-pattern" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <!-- Coluna Principal: Boas-Vindas & Epígrafes Literárias -->
-        <div class="hero-main">
-          <p class="hero-eyebrow">Faculdade de Letras · Universidade Federal de Minas Gerais</p>
-          <h1 class="hero-title" id="hero-title">
-            Diretório Acadêmico Carlos Drummond de Andrade
-          </h1>
-          <p class="hero-subtitle">
-            Representação estudantil, acolhimento e cultura na Faculdade de Letras da UFMG.
-          </p>
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Coluna Principal: Boas-Vindas & Mascote Mafalda -->
+          <div class="hero-main">
+            <p class="hero-eyebrow">Faculdade de Letras · Universidade Federal de Minas Gerais</p>
+            <h1 class="hero-title" id="hero-title">
+              Diretório Acadêmico Carlos Drummond de Andrade
+            </h1>
+            <p class="hero-subtitle">
+              Representação estudantil, acolhimento, informação acadêmica e cultura na Faculdade de Letras da UFMG.
+            </p>
 
-          <div class="hero-quotes-grid" aria-label="Epígrafes literárias">
-            <blockquote class="hero-quote" cite="João Guimarães Rosa — Grande Sertão: Veredas">
-              <p>
-                “O real não está na saída nem na chegada: ele se dispõe para a gente é no meio da travessia.”
-              </p>
-              <footer>— João Guimarães Rosa, <cite>Grande Sertão: Veredas</cite></footer>
-            </blockquote>
+            <!-- Mascote Oficial em Destaque Grande + Balão Interativo -->
+            <div class="hero-mascot-stage">
+              <div class="hero-mascot-figure">
+                <span class="hero-mascot-badge">Mascote do D.A. Letras</span>
+                <img
+                  id="hero-mascot-img"
+                  src="mafalda-estudando.png"
+                  alt="Mafalda — Mascote do Diretório Acadêmico Carlos Drummond de Andrade"
+                  class="hero-mascot-img"
+                  width="320"
+                  height="320"
+                  loading="eager"
+                >
+              </div>
 
-            <blockquote class="hero-quote" cite="Conceição Evaristo — Da calma e do silêncio">
-              <p>
-                “A nossa escrevivência não pode ser lida como histórias 
-para 'ninar os da casa grande' e sim para incomodá-los em seus sonos 
-injustos.”
-              </p>
-              <footer>— Conceição Evaristo, <cite>Da calma e do silêncio</cite></footer>
-            </blockquote>
+              <div class="hero-mascot-dialogue">
+                <div class="mascot-speech-bubble" id="mascot-speech-bubble" aria-live="polite">
+                  <span class="mascot-speech-tag" id="mascot-speech-tag">Mafalda · Estudos &amp; Letras</span>
+                  <p class="mascot-speech-text" id="mascot-speech-text">
+                    “Bem-vinde ao portal do D.A. Letras UFMG! Aqui você encontra oferta de disciplinas, grupos, assistência estudantil e tudo sobre a nossa graduação.”
+                  </p>
+                </div>
+
+                <div class="mascot-mood-switcher" role="group" aria-label="Alternar pose e fala da Mafalda">
+                  <button
+                    type="button"
+                    class="mascot-mood-btn is-active"
+                    data-mascot-img="mafalda-estudando.png"
+                    data-mascot-alt="Mafalda estudando com livro e lápis"
+                    data-mascot-tag="Mafalda · Estudos &amp; Letras"
+                    data-mascot-quote="“Bem-vinde ao portal do D.A. Letras UFMG! Aqui você encontra oferta de disciplinas, grupos, assistência estudantil e tudo sobre a nossa graduação.”"
+                  >
+                    📚 Estudando
+                  </button>
+                  <button
+                    type="button"
+                    class="mascot-mood-btn"
+                    data-mascot-img="mafalda-jornal.png"
+                    data-mascot-alt="Mafalda lendo jornal"
+                    data-mascot-tag="Mafalda · Informes &amp; Notícias"
+                    data-mascot-quote="“Informação é ferramenta de autonomia! Confira as novidades da FALE, os prazos do Colegiado e os canais oficiais do D.A.”"
+                  >
+                    📰 Lendo Jornal
+                  </button>
+                  <button
+                    type="button"
+                    class="mascot-mood-btn"
+                    data-mascot-img="mafalda-protesto.png"
+                    data-mascot-alt="Mafalda de punho erguido em defesa da educação"
+                    data-mascot-tag="Mafalda · Movimento Estudantil"
+                    data-mascot-quote="“Permanência estudantil é direito, não favor! Construa o movimento estudantil da Letras lado a lado com a Gestão Travessia.”"
+                  >
+                    ✊ Mobilização
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-quotes-grid" aria-label="Epígrafes literárias">
+              <blockquote class="hero-quote" cite="João Guimarães Rosa — Grande Sertão: Veredas">
+                <p>
+                  “O real não está na saída nem na chegada: ele se dispõe para a gente é no meio da travessia.”
+                </p>
+                <footer>— João Guimarães Rosa, <cite>Grande Sertão: Veredas</cite></footer>
+              </blockquote>
+
+              <blockquote class="hero-quote" cite="Conceição Evaristo — Da calma e do silêncio">
+                <p>
+                  “A nossa escrevivência não pode ser lida como histórias para 'ninar os da casa grande' e sim para incomodá-los em seus sonos injustos.”
+                </p>
+                <footer>— Conceição Evaristo, <cite>Da calma e do silêncio</cite></footer>
+              </blockquote>
+            </div>
           </div>
 
-          <div class="hero-actions">
-            <a class="btn btn-white" href="#grupos-whatsapp">
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-              Entrar nos Grupos de WhatsApp
-            </a>
-            <a class="btn btn-outline-white" href="#duvidas-colegiado">
-              Dúvidas e Colegiado
-            </a>
+          <!-- Coluna Lateral: Atual Gestão do D.A. (Gestão Travessia) -->
+          <aside class="gestao-sidebar" aria-labelledby="titulo-gestao-da">
+            <div class="gestao-logo-frame">
+              <img src="logo-travessia.jpg" alt="Logo Travessia — Atual Gestão do D.A. Letras UFMG" class="gestao-logo-img" width="665" height="339">
+            </div>
+
+            <div class="gestao-badges">
+              <span class="votes-badge">172 votos válidos</span>
+              <span class="gestao-coletivo-badge">Maioria Independente &amp; Rebeldia</span>
+            </div>
+
+            <h2 class="gestao-title" id="titulo-gestao-da">Atual Gestão do D.A.</h2>
+
+            <p class="gestao-text">
+              Nós somos a atual gestão do D.A. Letras UFMG, formada por maioria independente e pelo coletivo Rebeldia. Fomos eleitos por <strong class="gestao-highlight">172 votos válidos</strong> na última eleição, onde pautamos a necessidade de reconstruir o diretório, que estava em péssimas condições e abandonado. Com muitas mãos, conseguimos fazer isso e hoje temos um D.A. com um espaço físico mais acolhedor e que realmente dialoga com os estudantes, mas sabemos que esse é um processo, e que ainda precisamos fazer muito mais. Esse site é parte disso, mas precisamos de muitas mãos conosco. Por isso convidamos todos vocês a conhecerem e a construírem a gestão do D.A. Letras UFMG conosco!
+            </p>
+
+            <div class="gestao-cta">
+              <a class="btn btn-primary btn-sm btn-block" href="#grupos-whatsapp">
+                Construir o D.A. conosco →
+              </a>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Painel Interativo de Acesso Rápido às Abas do Portal -->
+        <div class="hero-hub" aria-labelledby="titulo-acesso-rapido">
+          <div class="hero-hub-header">
+            <div>
+              <span class="hero-hub-kicker">Navegação Rápida · Explore o Portal</span>
+              <h2 class="hero-hub-title" id="titulo-acesso-rapido">Acesse diretamente as seções do D.A.</h2>
+            </div>
+            <span class="hero-hub-hint">9 áreas organizadas para facilitar sua rotina na FALE</span>
           </div>
 
-          <!-- Presença da Mafalda no Início do Site -->
-          <div class="hero-mafalda-showcase" aria-label="Ilustrações da Mafalda — Leitura, crítica e movimento estudantil">
-            <div class="hero-mafalda-copy">
-              <span class="hero-mafalda-kicker">Letras, Leitura &amp; Voz Crítica</span>
-              <p class="hero-mafalda-text">
-                Com olhar curioso, livros abertos e espírito crítico para pensar a universidade e o mundo.
-              </p>
-            </div>
-            <div class="hero-mafalda-trio">
-              <span class="mafalda-sticker" title="Mafalda lendo jornal">
-                <img src="mafalda-jornal.png" alt="Mafalda lendo jornal" width="58" height="58" loading="eager">
+          <div class="hero-nav-cards">
+            <a class="hero-nav-card" href="#grupos-whatsapp">
+              <span class="hero-nav-card-icon" aria-hidden="true">💬</span>
+              <span class="hero-nav-card-body">
+                <strong>Grupos de WhatsApp</strong>
+                <span>Comunidade, avisos e turmas</span>
               </span>
-              <span class="mafalda-sticker" title="Mafalda estudando com livro e lápis">
-                <img src="mafalda-estudando.png" alt="Mafalda estudando com livro e lápis" width="58" height="58" loading="eager">
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-nav-card" href="#duvidas-colegiado">
+              <span class="hero-nav-card-icon" aria-hidden="true">❓</span>
+              <span class="hero-nav-card-body">
+                <strong>Dúvidas &amp; Colegiado</strong>
+                <span>Trancamento, matrícula e regras</span>
               </span>
-              <span class="mafalda-sticker" title="Mafalda em mobilização">
-                <img src="mafalda-protesto.png" alt="Mafalda de punho erguido" width="58" height="58" loading="eager">
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-nav-card" href="#oferta-curso">
+              <span class="hero-nav-card-icon" aria-hidden="true">📅</span>
+              <span class="hero-nav-card-body">
+                <strong>Oferta do Curso</strong>
+                <span>Disciplinas, turnos e docentes</span>
               </span>
-              <span class="mafalda-sticker mafalda-sticker--basta" title="Mafalda — Basta!">
-                <img src="mafalda-basta.jpg" alt="Mafalda gritando Basta!" width="50" height="64" loading="eager">
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-nav-card" href="#orientacoes-academicas">
+              <span class="hero-nav-card-icon" aria-hidden="true">🎓</span>
+              <span class="hero-nav-card-body">
+                <strong>Orientações Acadêmicas</strong>
+                <span>Percursos, AACC e habilitações</span>
               </span>
-            </div>
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-nav-card hero-nav-card--highlight" href="#assistencia-estudantil">
+              <span class="hero-nav-card-icon" aria-hidden="true">✊</span>
+              <span class="hero-nav-card-body">
+                <strong>Assistência Estudantil</strong>
+                <span>PRAE, FUMP, SINAE e luta estudantil</span>
+              </span>
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-nav-card" href="#atividades-clube">
+              <span class="hero-nav-card-icon" aria-hidden="true">📖</span>
+              <span class="hero-nav-card-body">
+                <strong>Atividades &amp; Clube do Livro</strong>
+                <span>Encontros culturais e debates</span>
+              </span>
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-nav-card" href="#lojinha-kits">
+              <span class="hero-nav-card-icon" aria-hidden="true">👕</span>
+              <span class="hero-nav-card-body">
+                <strong>Lojinha &amp; Kits</strong>
+                <span>Camisas, canecas e tirantes</span>
+              </span>
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-nav-card" href="#escaninhos">
+              <span class="hero-nav-card-icon" aria-hidden="true">🔐</span>
+              <span class="hero-nav-card-body">
+                <strong>Escaninhos</strong>
+                <span>Solicitação e regras de uso</span>
+              </span>
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-nav-card" href="#canais-sites">
+              <span class="hero-nav-card-icon" aria-hidden="true">🌐</span>
+              <span class="hero-nav-card-body">
+                <strong>Canais &amp; Sites</strong>
+                <span>Links institucionais da UFMG</span>
+              </span>
+              <span class="hero-nav-card-arrow" aria-hidden="true">→</span>
+            </a>
           </div>
         </div>
 
-        <!-- Coluna Lateral: Atual Gestão do D.A. (Gestão Travessia) -->
-        <aside class="gestao-sidebar" aria-labelledby="titulo-gestao-da">
-          <div class="gestao-logo-frame">
-            <img src="logo-travessia.jpg" alt="Logo Travessia — Atual Gestão do D.A. Letras UFMG" class="gestao-logo-img" width="665" height="339">
+        <!-- Mural de Notícias: Lançamento do Site Oficial do D.A. -->
+        <article class="hero-news-banner" aria-labelledby="titulo-noticia-lancamento">
+          <div class="hero-news-header">
+            <div class="hero-news-badges">
+              <span class="news-pill news-pill--yellow">Notícia em Destaque</span>
+              <span class="news-pill news-pill--blue">Gestão Travessia</span>
+              <time class="news-date" datetime="2026-12">Dezembro de 2026</time>
+            </div>
+            <h2 class="hero-news-title" id="titulo-noticia-lancamento">
+              Nasce o novo site oficial do D.A. Carlos Drummond de Andrade: informação pública, memória e ferramenta de organização estudantil
+            </h2>
           </div>
 
-          <div class="gestao-badges">
-            <span class="votes-badge">172 votos válidos</span>
-            <span class="gestao-coletivo-badge">Maioria Independente &amp; Rebeldia</span>
+          <div class="hero-news-body">
+            <div class="hero-news-text">
+              <p>
+                Com alegria, a <strong>Gestão Travessia</strong> entrega à comunidade da Faculdade de Letras da UFMG o primeiro portal digital contínuo do nosso Diretório Acadêmico. O projeto nasce com um intuito claro: <strong>democratizar o acesso às informações acadêmicas</strong>, combater a desorientação nos períodos de matrícula e fortalecer a organização coletiva dos estudantes.
+              </p>
+              <p>
+                Aqui reunimos em um só lugar a consulta interativa da oferta de disciplinas, guias práticos sobre o Colegiado e atividades complementares, caminhos para acessar a assistência estudantil (PRAE e FUMP), os grupos oficiais de WhatsApp, o Clube do Livro e os canais de contato direto com a gestão.
+              </p>
+            </div>
+
+            <div class="hero-news-pillars">
+              <div class="news-pillar-item">
+                <strong>1. Transparência &amp; Acesso</strong>
+                <span>Regras do curso e oferta de turmas organizadas de forma clara e pesquisável.</span>
+              </div>
+              <div class="news-pillar-item">
+                <strong>2. Acolhimento na FALE</strong>
+                <span>Ponte direta para caloures e veteranes se integrarem à vida universitária.</span>
+              </div>
+              <div class="news-pillar-item">
+                <strong>3. Construção Coletiva</strong>
+                <span>Um espaço vivo para divulgar lutas, eventos culturais e deliberações do D.A.</span>
+              </div>
+            </div>
           </div>
-
-          <h2 class="gestao-title" id="titulo-gestao-da">Atual Gestão do D.A.</h2>
-
-          <p class="gestao-text">
-            Nós somos a atual gestão do D.A. Letras UFMG, formada por 
-maioria independente e pelo coletivo Rebeldia. Fomos eleitos por <strong class="gestao-highlight">172 votos válidos</strong>
- na última eleição, onde pautamos a necessidade de reconstruir o 
-diretório, que estava em péssimas condições e abandonado. Com muitas 
-mãos, conseguimos fazer isso e hoje temos um D.A. com um espaço físico 
-mais acolhedor e que realmente dialoga com os estudantes, mas sabemos 
-que esse é um processo, e que ainda precisamos fazer muito mais. Esse 
-site é parte disso, mas precisamos de muitas mãos conosco. Por isso 
-convidamos todos vocês a conhecerem e a construírem a gestão do D.A. 
-Letras UFMG conosco!
-          </p>
-
-          <div class="gestao-cta">
-            <a class="btn btn-primary btn-sm btn-block" href="#grupos-whatsapp">
-              Construir o D.A. conosco →
-            </a>
-          </div>
-        </aside>
+        </article>
       </div>
     </section>
 
@@ -1631,12 +1778,26 @@ financeiro e condições materiais para estudar na Faculdade de
             </span>.
           </p>
         </header>
-        <figure class="mafalda-section-companion" style="margin: 0 0 1.5rem;">
-          <img src="mafalda-protesto.png" alt="Mafalda de punho erguido em defesa de direitos" width="68" height="68" loading="lazy">
-          <figcaption class="mafalda-companion-caption">
-            Permanência estudantil é direito: organização e luta na universidade pública.
-          </figcaption>
-        </figure>
+        <div class="assist-basta-hero">
+          <figure class="assist-basta-figure">
+            <img src="mafalda-basta.jpg" alt="Mafalda gritando Basta! em defesa da permanência estudantil" width="320" height="420" loading="lazy">
+          </figure>
+          <div class="assist-basta-content">
+            <span class="assist-basta-tag">Basta de cortes e precarização!</span>
+            <h3 class="assist-basta-title">Permanência estudantil é direito fundamental na universidade pública</h3>
+            <p class="assist-basta-text">
+              Nenhum estudante da Faculdade de Letras deve abandonar o curso por falta de alimentação, moradia, transporte ou apoio financeiro. Conheça abaixo como funcionam a PRAE e a FUMP, siga o passo a passo do estudo socioeconômico no SINAE e participe do debate por uma assistência estudantil <strong>100% pública, gratuita e universal</strong>.
+            </p>
+            <div class="assist-basta-actions">
+              <a class="btn btn-primary btn-sm" href="https://sinae.fump.ufmg.br/" target="_blank" rel="noopener noreferrer">
+                Acessar SINAE / FUMP ↗
+              </a>
+              <a class="btn btn-secondary btn-sm" href="#grupos-whatsapp">
+                Falar com o D.A. sobre auxílios
+              </a>
+            </div>
+          </div>
+        </div>
 
         <!-- Endereços eletrônicos oficiais -->
         <div class="official-portals-bar reveal-catalog" data-reveal="">
@@ -1834,10 +1995,10 @@ de Assuntos Estudantis (PRAE) apresentada pela Reitoria”</em> (Movimento
 como a assistência estudantil deve ser financiada e gerida na UFMG.
                 </p>
               </blockquote>
-              <figure class="mafalda-basta-card" style="margin: 0;">
-                <img src="mafalda-basta.jpg" alt="Mafalda gritando Basta!" loading="lazy">
+              <figure class="mafalda-basta-card mafalda-basta-card--large" style="margin: 0;">
+                <img src="mafalda-basta.jpg" alt="Mafalda gritando Basta!" width="300" height="390" loading="lazy">
                 <figcaption class="mafalda-basta-caption">
-                  Por assistência estudantil 100% pública, gratuita e de qualidade.
+                  <strong>BASTA!</strong> Por assistência estudantil 100% pública, gratuita e de qualidade.
                 </figcaption>
               </figure>
             </div>
